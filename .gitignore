@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# data outputs
+data/raw/
+data/processed/
+
+# misc
+.DS_Store
+.vscode/
+
+# test
+tests/*

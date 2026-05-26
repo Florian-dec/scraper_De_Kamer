@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: kamer-scraper
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: requests
+Requires-Dist: beautifulsoup4
+Requires-Dist: lxml
+Requires-Dist: pandas
+Requires-Dist: python-dotenv
